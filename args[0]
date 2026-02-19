@@ -1,0 +1,29 @@
+ => 
+{[31m[1m"[0m[31mcook[0m[31m[1m"[0m =>
+  [32m#<Rake::Task:0x0000770e70c5b9a8[0m
+   @action[32m=[0m[32m#<Proc:0x0000770e70d027d0 /home/xita/Desktop/custom_rake/Rakefile:1>[0m,
+   @already_ran[32m=[0m[36m[1mfalse[0m,
+   @arg_names[32m=[0m[],
+   @dependencies[32m=[0m[[31m[1m"[0m[31mlight_fire[0m[31m[1m"[0m, [31m[1m"[0m[31mpour_water[0m[31m[1m"[0m],
+   @name[32m=[0m[31m[1m"[0m[31mcook[0m[31m[1m"[0m[32m>[0m,
+ [31m[1m"[0m[31mpour_water[0m[31m[1m"[0m =>
+  [32m#<Rake::Task:0x0000770e70c5b908[0m
+   @action[32m=[0m[32m#<Proc:0x0000770e70d02410 /home/xita/Desktop/custom_rake/Rakefile:5>[0m,
+   @already_ran[32m=[0m[36m[1mfalse[0m,
+   @arg_names[32m=[0m[],
+   @dependencies[32m=[0m[[31m[1m"[0m[31mopen_restaurant[0m[31m[1m"[0m],
+   @name[32m=[0m[31m[1m"[0m[31mpour_water[0m[31m[1m"[0m[32m>[0m,
+ [31m[1m"[0m[31mlight_fire[0m[31m[1m"[0m =>
+  [32m#<Rake::Task:0x0000770e70c5b8b8[0m
+   @action[32m=[0m[32m#<Proc:0x0000770e70d021b8 /home/xita/Desktop/custom_rake/Rakefile:9>[0m,
+   @already_ran[32m=[0m[36m[1mfalse[0m,
+   @arg_names[32m=[0m[],
+   @dependencies[32m=[0m[[31m[1m"[0m[31mopen_restaurant[0m[31m[1m"[0m],
+   @name[32m=[0m[31m[1m"[0m[31mlight_fire[0m[31m[1m"[0m[32m>[0m,
+ [31m[1m"[0m[31m[1m"[0m =>
+  [32m#<Rake::Task:0x0000770e70c5b728[0m
+   @action[32m=[0m[32m#<Proc:0x0000770e70d01f60 /home/xita/Desktop/custom_rake/Rakefile:13>[0m,
+   @already_ran[32m=[0m[36m[1mfalse[0m,
+   @arg_names[32m=[0m[],
+   @dependencies[32m=[0m[],
+   @name[32m=[0m[31m[1m"[0m[31m[1m"[0m[32m>[0m} 

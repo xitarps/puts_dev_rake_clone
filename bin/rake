@@ -1,0 +1,39 @@
+#!/usr/bin/env ruby
+
+require_relative '../lib/rake_loader'
+load './Rakefile'
+
+def params_from_args(arg)
+                          #   $1     $2
+                          #greeting  30
+  brackets_args_regex = /^([^\[]+)\[(.*)\]$/
+  result = arg =~ brackets_args_regex
+  task_name = $1
+  raw_args = $2&.split(',')&.map(&:strip)
+
+  [result, task_name, raw_args]
+end
+
+def format_args(task, raw_args)
+  formatted_args = {}
+
+  task.arg_names.each.with_index do |name, index|
+    formatted_args[name.to_sym] = raw_args[index]
+  end
+
+  formatted_args
+end
+
+ARGV.each do |arg|
+  # true         greeting   [xita,30]
+  contain_parms, task_name, raw_args = params_from_args(arg)
+  if contain_parms
+    #"greeting[xita,30]"
+    task = Rake::Task.tasks[task_name]
+    formatted_args = format_args(task, raw_args)
+    task.invoke(formatted_args)
+  else
+    #"greeting"
+    Rake::Task.tasks[arg]&.invoke
+  end
+end
